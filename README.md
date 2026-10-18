@@ -59,4 +59,4 @@ Full API docs: [hexdocs.pm/xeger](https://hexdocs.pm/xeger) (latest release) or
 
 ## License
 
-[MIT](LICENSE)
+[Apache-2.0](LICENSE)
